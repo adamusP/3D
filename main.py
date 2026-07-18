@@ -379,15 +379,3 @@ if __name__ == '__main__':
     root.bind("<Destroy>", lambda event: print_stats() if event.widget == root else None)
     root.after(0, run_frame)
     root.mainloop()
-        
-
-
-"""
-TO DO
-
-FIX RENDER ZO ZADU
-FIX OTOCENIE
-PRIDAŤ ZBRAŇ A STRELY
-VYTVORIT ZEM
-
-"""
